@@ -3449,6 +3449,12 @@ SUMMARY:Stretching з @shchutska_ya
 UID:6f193a7e-9c1d-59de-a32b-9958896d0691@events-in-danang
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:вже сьогодні на 18:00 зустрічаємось на гру в мафію 🖤\nЗапрошую як досвідчених гравців\, так і тих\, хто ніколи не грав\nВартість ігрового вечора - 150к донгів\nХто бажає долучитись - пишіть @vikovalishina
+DTSTART:20261129T110000Z
+SUMMARY:Вечірня гра в мафію з @vikovalishina
+UID:6f7e9566-0051-5a94-a84b-060b47b1a64e@events-in-danang
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://maps.app.goo.gl/qHp5fQvXS48pAis56?g_st=ic\n\, 15:30\, наші дивляться матч Алькарас - Джоковіч (теніс). Приєднуйтесь)
 DTSTART:20260201T083000Z
 SUMMARY:Теніс
@@ -4914,6 +4920,12 @@ DESCRIPTION:Завтра у Reality Đà Nẵng гратиму концерт к
 DTSTART:20251102T120000Z
 SUMMARY:Концерт класичної музики та джазу
 UID:9f7e063b-f413-5cc7-8be9-8cf772ec6773@events-in-danang
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Будемо зараз з малечею кататися на \nроликах тут\n. Якщо хтось хоче\, приєднуйтеся. Орієнтовно 14:15-16:30
+DTSTART:20261129T071500Z
+SUMMARY:Катання на роликах для дітей та дорослих
+UID:9f8676f9-0ee6-5b20-922d-9348bd07b5d4@events-in-danang
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Поттреромани є в цьому чаті? Завтра на 19:00 обіцяють англомовний сеанс першої частини у вінком плажі. Я йду\, навіть\, якщо графік онлайн не співпадає з реальним розкладом. Хто ще хоче?
@@ -6530,6 +6542,12 @@ SUMMARY:Таємний Санта
 UID:da370d72-f91c-5185-9049-a6b28b2563b2@events-in-danang
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Проєктор придбано в IDLE. Сьогодні відкриваємо сезон новорічними серіями «Друзів». Затишна вечеря\, легкі закуски\, смачні напої і\, звісно\, попкорн від нас. Початок о 20:00. Приходьте\, подружимося :) https://share.google/5ZSZZ52PaGWANHo6V
+DTSTART:20261129T130000Z
+SUMMARY:Вечірня відкриття новорічними серіями 'Друзі'
+UID:da5fd6cf-e803-56a1-a00b-36f1d8110d04@events-in-danang
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:СЬОГОДНІ MAIA BEACH CLUB \n21:00 \nЛАЙК ТІЛЬКИ ВІД ТИХ ХТО БУДЕ\, РЕЗЕРВУЮ СТІЛ! \n♥️
 DTSTART:20260124T140000Z
 SUMMARY:Збір громади біля MAIA BEACH CLUB
@@ -6780,6 +6798,12 @@ DESCRIPTION:🌅 \n\nЗустрічаємо світанок на САП-дош�
 DTSTART:20260418T220000Z
 SUMMARY:Зустріч світанку на САП-дошках
 UID:e28bba03-bdd8-5005-a7b1-2f6293925f34@events-in-danang
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Збираємось з малим(4.8р) в ігрову кімнату в вінком\, будемо раді компанії 🤘🏻\nhttps://maps.app.goo.gl/C88tYWTx4kaiZfBM8?g_st=ic
+DTSTART:20261129T092341Z
+SUMMARY:Зустріч у ігровій кімнаті Vincom
+UID:e2c1d7ef-4ebc-56f6-a962-8254e3aa6533@events-in-danang
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:ВХІД БЕЗКОШТОВНИЙ)))\n\nЗАВТРА ВБОЛІВАЄМО ЗА УКРАЇНУ!\nЗбірна України Seniors 50+ виходить у плей-оф Pickleball World Cup 2026 у Дананзі!\n\nУкраїна — Австралія\n📅 4 вересня\n🕙 10:00\n📍 Tuyen Son B — Court B5\n\nЦе вже матч на виліт — Round of 32. Австралія виграла свою групу\, Україна виходить із 3-го місця групи F.\n\nПриходьте підтримати наших наживо! Беріть прапори\, синьо-жовте та хороший голос.\nУ разі перемоги Україна зіграє наступний матч уже о 12:00.\n\nЧекаємо всіх українців Дананга!\nПС: сьогодні було розйобно\, приходьте обовʼязково
